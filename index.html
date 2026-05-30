@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock</title>
+</head>
+<style>
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+    body{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(to bottom, blue, pink);
+        height: 100vh;
+    }
+    div{
+        display: flex;
+        flex-direction: column;
+        padding: 30px;
+        background-color: blueviolet;
+        border-radius: 15px;
+        width: 500px;
+        height: 230px;
+        justify-content: center;
+        align-items: center;
+        box-shadow: 9px 9px 8px rgba(0,0,0,0.8);
+    }
+
+    h1{
+        margin-bottom: 40px;
+        font-size: 35px;
+        text-align: center;
+        text-shadow: 0 0 2px red,
+                     0 0 4px red,
+                     0 0 8px red;
+    }
+    p{
+        font-size: 50px;
+        color: blanchedalmond;
+        text-align: center;
+        text-shadow:  0 0 5px #00f7ff,
+                      0 0 10px #00f7ff,
+                      0 0 20px #00f7ff;
+    }
+    p:hover{
+        color: black;
+    }
+</style>
+<body>
+    <div>
+        <h1>Digital Clock</h1>
+        <p><span id="hours">hours</span>: <span id="minutes">minutes</span>: <span id="seconds">seconds</span> <span id="ampm">ampm</span></p>
+    </div>
+</body>
+<script src="./index.js"></script>
+</html>
